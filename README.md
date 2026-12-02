@@ -1,92 +1,88 @@
-# Portfólio — Aléxia Mendes
+# Portfolio — Alexia Mendes
 
-Portfólio profissional de **Aléxia Mendes**, estudante de Ciência da Computação com foco em desenvolvimento de software, especialmente **Backend com Java e Spring Boot**, e evolução para Full Stack.
+Professional portfolio for **Alexia Mendes**, a Computer Science student focused on software development, especially **Backend development with Java and Spring Boot**, with a path toward Full Stack.
 
-O conteúdo profissional deste portfólio foi atualizado com base no currículo Master ATS 2026 e nos projetos públicos do GitHub.
+The professional content of this portfolio is based on the 2026 Master ATS résumé and public GitHub projects.
 
-## 👩‍💻 Perfil
+## Profile
 
-- Ciência da Computação — Estácio de Sá (2024 – Atual)
-- Foco: Desenvolvimento Backend / Java / Spring Boot
-- Objetivo: estágio, trainee ou posição inicial em Tecnologia
-- Áreas de interesse: Backend, Full Stack, QA/Testes, Suporte Técnico, Dados e Automação
-- Disponibilidade: presencial, híbrida ou remota
-- Inglês: C1 — Avançado, certificado EF SET
-- E-mail profissional: alexiaamendesdev@outlook.com
+- Computer Science — Estácio de Sá (2024–present)
+- Focus: Backend development / Java / Spring Boot
+- Goal: Internship, trainee program, or entry-level technology role
+- Areas of interest: Backend, Full Stack, QA/testing, technical support, data, and automation
+- Availability: On-site, hybrid, or remote
+- English: C1 Advanced, EF SET certificate
+- Professional email: alexiaamendesdev@outlook.com
 
-## 💼 Experiência
+## Experience
 
-### Recepcionista Clínica | Suporte Administrativo e T.I. — Consulmed
-**Fev/2024 – Atual**
+### Clinic Receptionist | Administrative and IT Support — Consulmed
+**Feb 2024–present**
 
-Atendimento presencial, telefônico e digital; gestão de agendas e confirmações; organização de exames e informações; suporte a rotinas administrativas e sistemas internos; apoio em faturamento, conferência de convênios, documentação e controle de processos; suporte operacional a sistemas e equipamentos; organização de fluxos, resolução de problemas e criação de materiais de comunicação.
+In-person, phone, and digital customer service; schedule and confirmation management; exam and information organization; support for administrative workflows and internal systems; assistance with billing, insurance checks, documentation, and process control; operational support for systems and equipment; workflow organization, problem-solving, and communication material creation.
 
-### Atendente de Telemarketing — Legião da Boa Vontade (LBV)
-**Ago/2023 – Nov/2023**
+### Telemarketing Representative — Legião da Boa Vontade (LBV)
+**Aug 2023–Nov 2023**
 
-Atendimento, comunicação, prospecção, negociação e cumprimento de metas.
+Customer service, communication, outreach, negotiation, and goal achievement.
 
-## 🛠️ Competências
+## Skills
 
-**Backend:** Java 21, Spring Boot, Spring Data JPA, APIs REST, Maven, Flyway  
-**Banco de Dados:** PostgreSQL, SQL, modelagem relacional  
-**Desenvolvimento:** Python, JavaScript, HTML5, CSS3, C# e C  
-**Ferramentas:** Git, GitHub, Docker, VS Code e IntelliJ IDEA  
-**Conceitos:** POO, Arquitetura em Camadas, Clean Code e API Design  
-**Em aperfeiçoamento:** React, TypeScript, Next.js, Spring Security, JWT, JUnit, Mockito, AWS e Kafka
+**Backend:** Java 21, Spring Boot, Spring Date JPA, REST APIs, Maven, Flyway  
+**Datebases:** PostgreSQL, SQL, relational modeling  
+**Development:** Python, JavaScript, HTML5, CSS3, C# and C  
+**Tools:** Git, GitHub, Docker, VS Code, and IntelliJ IDEA  
+**Concepts:** OOP, layered architecture, clean code, and API design  
+**Currently developing:** React, TypeScript, Next.js, Spring Security, JWT, JUnit, Mockito, AWS, and Kafka
 
-## 🚀 Projetos
+## Projects
 
 ### Instrua
-Plataforma full stack em desenvolvimento para automatizar confirmações de presença e distribuição dinâmica de instruções. O projeto utiliza Java 21, Spring Boot, PostgreSQL, REST APIs, Spring Data JPA, Flyway, Maven e Docker, com frontend React em evolução.
+Full-stack platform in development to automate appointment confirmations and dynamically deliver patient instructions. The project uses Java 21, Spring Boot, PostgreSQL, REST APIs, Spring Date JPA, Flyway, Maven, and Docker, with a React frontend in progress.
 
 ### NEXA / Nexa Bill
-Plataforma de gestão para clínicas em desenvolvimento, organizada em módulos. O **Instrua** cuida da jornada clínica; o **Nexa Bill** concentra faturamento, lotes, guias, protocolos e relatórios.
+Modular clinic management platform in development. **Instrua** supports the patient journey; **Nexa Bill** handles billing, batches, claims, protocols, and reports.
 
-### Projetos acadêmicos e demais projetos
-Aplicação desktop em Python para geração de relatórios profissionais em Excel, incluindo relatórios financeiros, comerciais e de cobrança, seleção de períodos, histórico e interface acessível. Tecnologias: Python, KivyMD, Pandas e Openpyxl.
+### Academic and other projects
+Python desktop application for creating professional Excel reports, including financial, sales, and billing reports, period selection, history, and an accessible interface. Technologies: Python, KivyMD, Pandas, and Openpyxl.
 
-### Super Trunfo
-Jogo de cartas em C# com carregamento de cartas via JSON, interface de linha de comando, turnos, comparação de atributos, Super Trunfo e tratamento de empates.
+### Super Trump
+C# card game with JSON card loading, a command-line interface, turns, attribute comparisons, Super Trump, and tie handling.
 
-### Batalha Naval
-Projeto acadêmico em C que explora vetores, matrizes, posicionamento de navios e habilidades especiais com padrões de cone, cruz e octaedro.
+### Battleship
+Academic C project exploring vectors, matrices, ship placement, and special abilities with cone, cross, and octahedron patterns.
 
-### Xadrez
-Trabalho acadêmico desenvolvido em C# para praticar programação e lógica por meio de um projeto baseado no jogo de xadrez.
+### Chess
+Academic C# project for practicing programming and logic through a chess-based game.
 
-## 🎨 Sobre o site
+## About the website
 
-- HTML5
-- CSS3
-- JavaScript
-- Design responsivo
-- Gradiente rosa claro → lilás
-- Dark Mode com persistência via `localStorage`
-- Navegação suave
-- Menu mobile
-- Efeito de texto digitado
-- Links diretos para os projetos no GitHub
-- Contato via `mailto:` direcionado ao Outlook
+- HTML5, CSS3, and JavaScript
+- Responsive design
+- Dark mode saved with `localStorage`
+- Smooth navigation and mobile menu
+- Typing text effect
+- Direct links to GitHub projects
+- Contact form opens an email draft in Outlook
 
-## 📂 Estrutura
+## Structure
 
 ```text
 portifolio/
 ├── index.html
 ├── 1725635186385.jpeg
 ├── README.md
-└── .gitattributes
+└──.gitattributes
 ```
 
-## 🌐 Publicação
+## Publishing
 
-Este projeto pode ser publicado como site estático pelo GitHub Pages.
+This project can be published as a static website with GitHub Pages.
 
-## 👩‍💻 Autora
+## Author
 
-**Aléxia Mendes**
+**Alexia Mendes**
 
 - GitHub: https://github.com/alexia-dev
 - LinkedIn: https://www.linkedin.com/in/alexiaamendes/
-- E-mail profissional: alexiaamendesdev@outlook.com
+- Professional email: alexiaamendesdev@outlook.com
