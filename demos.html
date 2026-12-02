@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Central de Demos | Aléxia Mendes</title>
+<title>Demo Hub | Alexia Mendes</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <style>
 :root{--bg:#08060d;--panel:#14101d;--panel2:#1b1425;--pink:#ff4fc4;--violet:#9b5cff;--blue:#5c8dff;--text:#faf5ff;--muted:#c7bbd2;--line:rgba(255,255,255,.12);--ok:#62e6a6;--danger:#ff5577}
@@ -40,58 +40,58 @@ body{background:linear-gradient(145deg,#fff8f2,#f7e8e0);color:var(--ink)}
 <body>
 <div class="layout">
 <aside class="side">
-<a class="brand" href="index.html"><i class="fa-solid fa-code"></i> aléxia mendes</a>
+<a class="brand" href="index.html"><i class="fa-solid fa-code"></i> alexia mendes</a>
 
 <nav class="nav">
-<a href="index.html"><i class="fa-solid fa-house"></i> Início</a><a href="projetos.html#instrua-demo"><i class="fa-solid fa-paw"></i> Instrua • Demo Web</a><a href="nexa-bill-demo.html"><i class="fa-solid fa-chart-column"></i> Nexa Bill • Demo Web</a>
-<a href="projetos.html"><i class="fa-solid fa-layer-group"></i> Projetos</a>
-<a href="#jogos"><i class="fa-solid fa-gamepad"></i> Jogos</a>
-<a href="sobre.html"><i class="fa-solid fa-user"></i> Sobre</a><a href="contato.html"><i class="fa-regular fa-envelope"></i> Contato</a><a href="https://github.com/alexia-dev" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+<a href="index.html"><i class="fa-solid fa-house"></i> Home</a><a href="projetos.html#instrua-demo"><i class="fa-solid fa-paw"></i> Instrua • Demo Web</a><a href="nexa-bill-demo.html"><i class="fa-solid fa-chart-column"></i> Nexa Bill • Demo Web</a>
+<a href="projetos.html"><i class="fa-solid fa-layer-group"></i> Projects</a>
+<a href="#jogos"><i class="fa-solid fa-gamepad"></i> Games</a>
+<a href="sobre.html"><i class="fa-solid fa-user"></i> About</a><a href="contato.html"><i class="fa-regular fa-envelope"></i> Contact</a><a href="https://github.com/alexia-dev" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
 </nav>
 </aside>
 <main class="main">
-<a class="back" href="index.html">← Voltar ao início</a>
+<a class="back" href="index.html">← Back to home</a>
 <header class="hero">
-<div class="eyebrow">LABORATÓRIO DE PROJETOS</div>
-<h1>Veja, entenda e interaja.</h1>
-<p>Uma Central de Demos feita para mostrar o que cada projeto é de verdade — com interfaces visuais para os aplicativos e áreas interativas para os projetos acadêmicos.</p>
-<div class="filters"><a class="filter" href="#projetos" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(90deg,rgba(255,79,196,.22),rgba(155,92,255,.22));border-color:rgba(255,79,196,.55);font-weight:700"><i class="fa-solid fa-folder-open"></i> Acessar Projetos</a><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="apps">Aplicativos</button><button class="filter" data-filter="games">Jogos</button></div>
+<div class="eyebrow">PROJECT LAB</div>
+<h1>See, understand, and interact.</h1>
+<p>A demo hub that shows what each project does through app interface previews and interactive sections for academic projects.</p>
+<div class="filters"><a class="filter" href="#projetos" style="display:inline-flex;align-items:center;gap:7px;background:linear-gradient(90deg,rgba(255,79,196,.22),rgba(155,92,255,.22));border-color:rgba(255,79,196,.55);font-weight:700"><i class="fa-solid fa-folder-open"></i> Browse projects</a><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="apps">Apps</button><button class="filter" data-filter="games">Games</button></div>
 </header>
 <section id="projetos" class="section" data-type="apps">
-<h2>Aplicativos em desenvolvimento</h2><p>Os projetos aparecem uma única vez, com uma representação visual clara da proposta.</p>
+<h2>Apps in development</h2><p>Each project appears once, with a clear visual representation of its purpose.</p>
 <div class="projects">
 <article class="project item-app">
-<div class="project-head"><div><h3>🦊 INSTRUA</h3><p>Plataforma para confirmação de presença e distribuição dinâmica de instruções. Projeto pessoal full stack em desenvolvimento.</p></div><span class="badge">EM DESENVOLVIMENTO</span></div>
-<div class="project-body"><div class="info"><strong>O que é?</strong><br>Conecta clínica e paciente em um fluxo de confirmação de consultas/exames, instruções personalizadas, acompanhamento e comunicação.<br><br><strong>O que você consegue visualizar aqui?</strong><br>Dashboard, agenda, pacientes, exame agendado e a ação de confirmação. O mockup é uma representação visual do produto em evolução.<div class="stack"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">React</span><span class="tag">Docker</span></div></div>
-<div class="mock"><div class="mockbar"><b>Instrua</b><span>Paciente</span></div><div class="mockbody"><div class="mnav"><span class="on">Dashboard</span><span>Agendamentos</span><span>Pacientes</span><span>Instruções</span></div><div class="mcontent"><h4>Olá! 👋</h4><div class="mstats"><div><b>01</b><small>Próximo exame</small></div><div><b>1</b><small>Instrução</small></div><div><b>✓</b><small>Status</small></div></div><div class="mcard"><b>Endoscopia</b><small>15/10/2026 • 08:30</small><button class="mockbtn" onclick="instruaDemo(this)">Confirmar presença</button></div><div id="instruaResult" class="result"></div></div></div></div>
+<div class="project-head"><div><h3>🦊 INSTRUA</h3><p>A platform for appointment confirmations and dynamic patient instructions. An independent full-stack project in development.</p></div><span class="badge">IN DEVELOPMENT</span></div>
+<div class="project-body"><div class="info"><strong>What is it?</strong><br>It connects clinics and patients through appointment and exam confirmations, personalized instructions, follow-ups, and communication.<br><br><strong>What can you explore here?</strong><br>A dashboard, schedule, patients, a scheduled exam, and the confirmation action. This mockup is a visual representation of a product in progress.<div class="stack"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">React</span><span class="tag">Docker</span></div></div>
+<div class="mock"><div class="mockbar"><b>Instrua</b><span>Patient</span></div><div class="mockbody"><div class="mnav"><span class="on">Dashboard</span><span>Appointments</span><span>Patients</span><span>Instructions</span></div><div class="mcontent"><h4>Hello! 👋</h4><div class="mstats"><div><b>01</b><small>Next exam</small></div><div><b>1</b><small>Instruction</small></div><div><b>✓</b><small>Status</small></div></div><div class="mcard"><b>Endoscopy</b><small>15/10/2026 • 08:30</small><button class="mockbtn" onclick="instruaDemo(this)">Confirm attendance</button></div><div id="instruaResult" class="result"></div></div></div></div>
 </div>
 </article>
 <article class="project item-app">
-<div class="project-head"><div><h3>📊 NEXA</h3><p>Nexa Bill voltado à organização e automação de informações de faturamento e lotes.</p></div><span class="badge">EM DESENVOLVIMENTO</span></div>
-<div class="project-body"><div class="info"><strong>O que é?</strong><br>Aplicativo pensado para estruturar dados de faturamento, organizar lotes e facilitar a geração e conferência de relatórios.<br><br><strong>O que esta demo mostra?</strong><br>Uma visão conceitual de painel, lotes processados e relatório. É uma demonstração visual com dados fictícios, não uma conexão com dados reais.<div class="stack"><span class="tag">Excel</span><span class="tag">Automação</span><span class="tag">Relatórios</span><span class="tag">Dados</span></div></div>
-<div class="mock"><div class="mockbar"><b>NEXA</b><span>Faturamento</span></div><div class="mcontent"><div class="mstats"><div><b>128</b><small>Lotes</small></div><div><b>R$ 84k</b><small>Processado</small></div><div><b>96%</b><small>Conferido</small></div></div><div class="mcard"><b>Lote #0248</b><small>32 registros • Processamento concluído</small><button class="mockbtn" onclick="sifacDemo()">Abrir relatório</button><div id="sifacResult" class="result"></div></div><div class="mcard"><b>Fluxo</b><small>Importar → Validar → Organizar → Relatório</small></div></div></div>
+<div class="project-head"><div><h3>📊 NEXA</h3><p>Nexa Bill is designed to organize and automate billing and batch information.</p></div><span class="badge">IN DEVELOPMENT</span></div>
+<div class="project-body"><div class="info"><strong>What is it?</strong><br>An app designed to structure billing data, organize batches, and simplify report generation and review.<br><br><strong>What does this demo show?</strong><br>A conceptual dashboard, processed batches, and reports. This visual demo uses fictional data and is not connected to real data.<div class="stack"><span class="tag">Excel</span><span class="tag">Automation</span><span class="tag">Reports</span><span class="tag">Date</span></div></div>
+<div class="mock"><div class="mockbar"><b>NEXA</b><span>Billing</span></div><div class="mcontent"><div class="mstats"><div><b>128</b><small>Batches</small></div><div><b>BRL 84k</b><small>Processed</small></div><div><b>96%</b><small>Reviewed</small></div></div><div class="mcard"><b>Batch #0248</b><small>32 records • Processing complete</small><button class="mockbtn" onclick="sifacDemo()">Open report</button><div id="sifacResult" class="result"></div></div><div class="mcard"><b>Workflow</b><small>Import → Validate → Organize → Report</small></div></div></div>
 </div>
 </article>
 </div>
 </section>
 <section id="jogos" class="section" data-type="games">
-<h2>🎮 Projetos acadêmicos jogáveis</h2><p>Agora dá para entender visualmente o que cada projeto é antes de jogar.</p>
+<h2>🎮 Playable academic projects</h2><p>You can now see what each project is about before playing.</p>
 <div class="games">
-<article class="game item-game"><h3>🚢 Batalha Naval</h3><p>Adaptação do jogo em C: tabuleiro 8×8, três navios de tamanhos 3, 2 e 2, posicionamento horizontal/vertical, radar inimigo e ataques alternados contra a CPU.</p><div class="gamebox"><div class="naval-layout"><div><small class="board-label">RADAR INIMIGO · 8 × 8</small><div id="navalBoard" class="board"></div></div><div><small class="board-label">SUA FROTA</small><div id="navalOwnBoard" class="board own-board"></div></div></div><div id="navalStats" class="result"></div><div class="controls"><button class="btn" onclick="resetNaval()">Nova partida</button></div><div id="navalResult" class="result">Clique em uma casa para atacar.</div></div><div class="notice">Projeto acadêmico originalmente desenvolvido em C. Esta versão web é uma demonstração interativa.</div></article>
-<article class="game item-game"><h3>🃏 Super Trunfo</h3><p>Escolha um atributo da sua carta. O valor é comparado com o adversário e o resultado aparece na hora.</p><div class="gamebox"><div id="trunfoCards" class="cards"></div><div id="trunfoScore" class="result"></div><div class="controls"><button id="trunfoNext" class="btn" disabled>Próxima rodada</button><button class="btn" onclick="resetTrunfo()">Reiniciar</button></div><div class="vs">VS</div><div id="trunfoResult" class="result">Escolha um atributo.</div></div><div class="notice">Projeto acadêmico em C#/.NET 8: cartas de estados brasileiros, cinco atributos, escolha do atributo, comparação e histórico de vitórias/derrotas/empates. Esta tela é uma adaptação web.</div></article>
-<article class="game item-game"><h3>♟️ Xadrez</h3><p>Adaptação do jogo de terminal em C#/.NET 8: tabuleiro 8×8, turnos alternados, movimentos básicos das peças e capturas.</p><div class="gamebox"><div class="chesswrap"><div id="chessBoard" class="chess"></div><div class="chessinfo"><b>Como usar</b><span id="chessStatus">Clique em uma peça.</span><br><br><b>Legenda</b><span>♟ peça preta<br>♙ peça branca<br>Casas claras/escuras = tabuleiro</span></div></div></div><div class="notice">Projeto acadêmico em C#. A versão atual ainda não valida xeque, xeque-mate, roque ou en passant.</div></article>
+<article class="game item-game"><h3>🚢 Battleship</h3><p>A web adaptation of the C game: an 8×8 board, three ships of lengths 3, 2, and 2, horizontal or vertical placement, an enemy radar, and alternating attacks against the computer.</p><div class="gamebox"><div class="naval-layout"><div><small class="board-label">ENEMY RADAR · 8 × 8</small><div id="navalBoard" class="board"></div></div><div><small class="board-label">YOUR FLEET</small><div id="navalOwnBoard" class="board own-board"></div></div></div><div id="navalStats" class="result"></div><div class="controls"><button class="btn" onclick="resetNaval()">New game</button></div><div id="navalResult" class="result">Click a square to attack.</div></div><div class="notice">Originally developed in C as an academic project. This web version is an interactive demo.</div></article>
+<article class="game item-game"><h3>🃏 Super Trump</h3><p>Choose a statistic on your card. It is compared with your opponent's, and the result appears immediately.</p><div class="gamebox"><div id="trunfoCards" class="cards"></div><div id="trunfoScore" class="result"></div><div class="controls"><button id="trunfoNext" class="btn" disabled>Next round</button><button class="btn" onclick="resetTrunfo()">Restart</button></div><div class="vs">VS</div><div id="trunfoResult" class="result">Choose a statistic.</div></div><div class="notice">An academic C#/.NET 8 project featuring Brazilian state cards, five statistics, player-selected comparisons, and a win/loss/tie history. This screen is a web adaptation.</div></article>
+<article class="game item-game"><h3>♟️ Chess</h3><p>A web adaptation of the C#/.NET 8 terminal game: an 8×8 board, alternating turns, basic piece moves, and captures.</p><div class="gamebox"><div class="chesswrap"><div id="chessBoard" class="chess"></div><div class="chessinfo"><b>How to play</b><span id="chessStatus">Select a piece.</span><br><br><b>Legend</b><span>♟ black piece<br>♙ white piece<br>Light/dark squares = board</span></div></div></div><div class="notice">An academic C# project. The current version does not validate check, checkmate, castling, or en passant.</div></article>
 </div>
 </section>
-<footer style="margin-top:55px;padding:22px 0;border-top:1px solid var(--line);color:#988ba4">© 2026 Aléxia Mendes • Central de Demos • Java / Spring Boot / Full Stack</footer>
+<footer style="margin-top:55px;padding:22px 0;border-top:1px solid var(--line);color:#988ba4">© 2026 Alexia Mendes • Demo Hub • Java / Spring Boot / Full Stack</footer>
 </main>
 </div>
 <script>
 const filters=document.querySelectorAll('.filter');
 filters.forEach(f=>f.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));f.classList.add('active');const v=f.dataset.filter;document.querySelectorAll('[data-type]').forEach(sec=>sec.classList.toggle('hidden',v!=='all'&&sec.dataset.type!==v));}));
-function instruaDemo(btn){btn.textContent='Presença confirmada ✓';btn.disabled=true;document.getElementById('instruaResult').textContent='Confirmação registrada nesta demonstração local. Nenhuma API foi chamada.'}
-function sifacDemo(){document.getElementById('sifacResult').textContent='Relatório demonstrativo com dados fictícios. No aplicativo original, os registros são persistidos localmente e revisados antes da exportação.'}
+function instruaDemo(btn){btn.textContent='Attendance confirmed ✓';btn.disabled=true;document.getElementById('instruaResult').textContent='Confirmation recorded in this local demo. No API was called.'}
+function sifacDemo(){document.getElementById('sifacResult').textContent='Sample report with fictional data. In the original app, records are stored locally and reviewed before export.'}
 
-/* Batalha Naval: 8x8, navios 3-2-2, posicionamento automático aleatório nesta prévia, ataques alternados com CPU. */
+/* Battleship: 8x8 board, 3-2-2 ships placed randomly in this preview, alternating attacks against the computer. */
 const S=8, fleet=[3,2,2];let pBoard=[],eBoard=[],pShots=new Set(),cShots=new Set(),turn='p',finished=false;
 function clearSea(){return Array(64).fill('~')}
 function fits(board,start,len,vertical){let r=start>>3,c=start%8;for(let k=0;k<len;k++){let y=r+(vertical?k:0),x=c+(vertical?0:k);if(y<0||y>=8||x<0||x>=8||board[y*8+x]!=='~')return false}return true}
@@ -99,37 +99,37 @@ function placeShip(board,start,len,vertical){for(let k=0;k<len;k++)board[start+(
 function fleetRandom(board){for(let len of fleet){let ok=false;while(!ok){let pos=Math.floor(Math.random()*64),v=Math.random()<.5;if(fits(board,pos,len,v)){placeShip(board,pos,len,v);ok=true}}}}
 function remain(board){return board.filter(x=>x==='#').length}
 function coord(i){return String.fromCharCode(65+i%8)+(1+(i>>3))}
-function buildNaval(){pBoard=clearSea();eBoard=clearSea();fleetRandom(pBoard);fleetRandom(eBoard);pShots.clear();cShots.clear();turn='p';finished=false;renderNaval('Frotas posicionadas aleatoriamente. Escolha uma casa do radar inimigo.')}
+function buildNaval(){pBoard=clearSea();eBoard=clearSea();fleetRandom(pBoard);fleetRandom(eBoard);pShots.clear();cShots.clear();turn='p';finished=false;renderNaval('Fleets placed randomly. Choose a square on the enemy radar.')}
 function renderNaval(msg){const radar=document.getElementById('navalBoard');if(!radar)return;radar.innerHTML='';for(let i=0;i<64;i++){let b=document.createElement('button');b.className='cell';b.setAttribute('aria-label',coord(i));if(pShots.has(i)){b.textContent=eBoard[i]==='X'?'×':'·';b.classList.add(eBoard[i]==='X'?'hit':'miss')}b.disabled=finished||turn!=='p'||pShots.has(i);b.onclick=()=>attackPlayer(i);radar.appendChild(b)}
 const own=document.getElementById('navalOwnBoard');if(own){own.innerHTML='';for(let i=0;i<64;i++){let b=document.createElement('span');b.className='cell';if(pBoard[i]==='#')b.classList.add('ship');if(pBoard[i]==='X'){b.classList.add('hit');b.textContent='×'}else if(pBoard[i]==='o'){b.classList.add('miss');b.textContent='·'}else if(pBoard[i]==='#')b.textContent='■';own.appendChild(b)}}
-const stats=document.getElementById('navalStats');if(stats)stats.textContent='Sua frota: '+remain(pBoard)+' casas · Frota inimiga: '+remain(eBoard)+' casas';
+const stats=document.getElementById('navalStats');if(stats)stats.textContent='Your fleet: '+remain(pBoard)+' squares · Enemy fleet: '+remain(eBoard)+' casas';
 const result=document.getElementById('navalResult');if(result&&msg)result.textContent=msg}
-function attackPlayer(i){if(finished||turn!=='p'||pShots.has(i))return;pShots.add(i);let msg;if(eBoard[i]==='#'){eBoard[i]='X';msg='Acerto em '+coord(i)+'!'}else{eBoard[i]='o';msg='Água em '+coord(i)+'.'}if(remain(eBoard)===0){finished=true;msg='Vitória! Você afundou toda a frota inimiga.';renderNaval(msg);return}turn='cpu';renderNaval(msg);setTimeout(attackCPU,450)}
-function attackCPU(){if(finished)return;let i;do{i=Math.floor(Math.random()*64)}while(cShots.has(i));cShots.add(i);let msg;if(pBoard[i]==='#'){pBoard[i]='X';msg='CPU acertou '+coord(i)+' na sua frota.'}else{pBoard[i]='o';msg='CPU errou em '+coord(i)+'.'}if(remain(pBoard)===0){finished=true;msg='Derrota: a CPU afundou sua frota.'}else turn='p';renderNaval(msg)}
+function attackPlayer(i){if(finished||turn!=='p'||pShots.has(i))return;pShots.add(i);let msg;if(eBoard[i]==='#'){eBoard[i]='X';msg='Hit at '+coord(i)+'!'}else{eBoard[i]='o';msg='Miss at '+coord(i)+'.'}if(remain(eBoard)===0){finished=true;msg='You win! You sank the entire enemy fleet.';renderNaval(msg);return}turn='cpu';renderNaval(msg);setTimeout(attackCPU,450)}
+function attackCPU(){if(finished)return;let i;do{i=Math.floor(Math.random()*64)}while(cShots.has(i));cShots.add(i);let msg;if(pBoard[i]==='#'){pBoard[i]='X';msg='The computer hit '+coord(i)+' in your fleet.'}else{pBoard[i]='o';msg='The computer missed at '+coord(i)+'.'}if(remain(pBoard)===0){finished=true;msg='You lost: the computer sank your fleet.'}else turn='p';renderNaval(msg)}
 function resetNaval(){buildNaval()}buildNaval();
 
-/* Super Trunfo: atributos/nomes conforme o console app. */
+/* Super Trump: statistics and names follow the console app. */
 const cards=[{name:'Pernambuco',population:9058931,gdp:254955,area:98068,tourism:185,density:92.37},{name:'Bahia',population:14136417,gdp:352618,area:564760,tourism:200,density:25.04},{name:'São Paulo',population:44411238,gdp:3200000,area:248219,tourism:230,density:178.96},{name:'Amazonas',population:3941613,gdp:131531,area:1559167,tourism:95,density:2.53}];
-const attributes=[['population','População'],['gdp','PIB'],['area','Área'],['tourism','Pontos turísticos'],['density','Densidade demográfica']];
+const attributes=[['population','Population'],['gdp','GDP'],['area','Area'],['tourism','Tourist attractions'],['density','Population density']];
 let turnCard=0,oppCard=1,score={w:0,l:0,t:0},round=1;
-function fmt(n){return new Intl.NumberFormat('pt-BR').format(n)}
-function renderCards(){let a=cards[turnCard],b=cards[oppCard],el=document.getElementById('trunfoCards');if(!el)return;el.innerHTML=[a,b].map((c,i)=>'<div class="tcard '+(i?'enemy':'')+'"><h4>'+(i?'Adversário':'Sua carta')+'</h4><b>'+c.name+'</b>'+attributes.map(x=>'<button class="statbtn" '+(i?'disabled':'onclick="trunfo(\''+x[0]+'\')"')+'>'+x[1]+' <span>'+fmt(c[x[0]])+'</span></button>').join('')+'</div>').join('');let st=document.getElementById('trunfoScore');if(st)st.textContent='Vitórias '+score.w+' · Derrotas '+score.l+' · Empates '+score.t+' · Rodada '+round}
-function trunfo(key){let a=cards[turnCard],b=cards[oppCard],better=key==='density'?a[key]<b[key]:a[key]>b[key],tie=a[key]===b[key];if(tie)score.t++;else if(better)score.w++;else score.l++;document.getElementById('trunfoResult').textContent=(tie?'Empate':better?'Você venceu':'Adversário venceu')+' — '+attributes.find(x=>x[0]===key)[1]+'. '+a.name+': '+fmt(a[key])+' · '+b.name+': '+fmt(b[key]);turnCard=oppCard;oppCard=(oppCard+1)%cards.length;document.getElementById('trunfoNext').disabled=false}
-function nextTrunfo(){round++;renderCards();document.getElementById('trunfoResult').textContent='Sua vez de escolher um atributo.';document.getElementById('trunfoNext').disabled=true}
-function resetTrunfo(){turnCard=0;oppCard=1;score={w:0,l:0,t:0};round=1;renderCards();document.getElementById('trunfoResult').textContent='Escolha um atributo.';document.getElementById('trunfoNext').disabled=true}
+function fmt(n){return new Intl.NumberFormat('en-US').format(n)}
+function renderCards(){let a=cards[turnCard],b=cards[oppCard],el=document.getElementById('trunfoCards');if(!el)return;el.innerHTML=[a,b].map((c,i)=>'<div class="tcard '+(i?'enemy':'')+'"><h4>'+(i?'Opponent':'Your card')+'</h4><b>'+c.name+'</b>'+attributes.map(x=>'<button class="statbtn" '+(i?'disabled':'onclick="trunfo(\''+x[0]+'\')"')+'>'+x[1]+' <span>'+fmt(c[x[0]])+'</span></button>').join('')+'</div>').join('');let st=document.getElementById('trunfoScore');if(st)st.textContent='Wins '+score.w+' · Losses '+score.l+' · Ties '+score.t+' · Round '+round}
+function trunfo(key){let a=cards[turnCard],b=cards[oppCard],better=key==='density'?a[key]<b[key]:a[key]>b[key],tie=a[key]===b[key];if(tie)score.t++;else if(better)score.w++;else score.l++;document.getElementById('trunfoResult').textContent=(tie?'Tie':better?'You won':'Your opponent won')+' — '+attributes.find(x=>x[0]===key)[1]+'. '+a.name+': '+fmt(a[key])+' · '+b.name+': '+fmt(b[key]);turnCard=oppCard;oppCard=(oppCard+1)%cards.length;document.getElementById('trunfoNext').disabled=false}
+function nextTrunfo(){round++;renderCards();document.getElementById('trunfoResult').textContent='Your turn to choose a statistic.';document.getElementById('trunfoNext').disabled=true}
+function resetTrunfo(){turnCard=0;oppCard=1;score={w:0,l:0,t:0};round=1;renderCards();document.getElementById('trunfoResult').textContent='Choose a statistic.';document.getElementById('trunfoNext').disabled=true}
 document.getElementById('trunfoNext')?.addEventListener('click',nextTrunfo);renderCards();
 
-/* Xadrez acadêmico C#: dois jogadores, movimentos básicos e capturas; sem xeque, roque ou en passant. */
+/* Academic C# chess: two players, basic moves and captures; no check validation, castling, or en passant. */
 const start={};const rank=['R','N','B','Q','K','B','N','R'];for(let c=0;c<8;c++){start[c]=rank[c].toLowerCase();start[8+c]='p';start[48+c]='P';start[56+c]=rank[c]}
 let board={},side='white',selected=null,captured={white:0,black:0};
 const glyph={K:'♔',Q:'♕',R:'♖',B:'♗',N:'♘',P:'♙',k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
 function color(piece){return piece===piece.toUpperCase()?'white':'black'}
 function pathClear(from,to,dr,dc){let r=(from>>3)+Math.sign(dr),c=from%8+Math.sign(dc),rr=to>>3,cc=to%8;while(r!==rr||c!==cc){if(board[r*8+c])return false;r+=Math.sign(dr);c+=Math.sign(dc)}return true}
 function valid(from,to){let p=board[from],d=board[to];if(!p||from===to||d&&color(d)===side)return false;let r1=from>>3,c1=from%8,r2=to>>3,c2=to%8,dr=r2-r1,dc=c2-c1,ar=Math.abs(dr),ac=Math.abs(dc),k=p.toUpperCase();if(k==='P'){let dir=side==='white'?-1:1,home=side==='white'?6:1;if(dc===0&&!d&&dr===dir)return true;if(dc===0&&!d&&r1===home&&dr===2*dir&&!board[(r1+dir)*8+c1])return true;return ac===1&&dr===dir&&!!d}if(k==='N')return ar===2&&ac===1||ar===1&&ac===2;if(k==='B')return ar===ac&&pathClear(from,to,dr,dc);if(k==='R')return(ar===0||ac===0)&&ar+ac>0&&pathClear(from,to,dr,dc);if(k==='Q')return(ar===ac||ar===0||ac===0)&&ar+ac>0&&pathClear(from,to,dr,dc);if(k==='K')return ar<=1&&ac<=1&&ar+ac>0;return false}
-function renderChess(msg){let el=document.getElementById('chessBoard');if(!el)return;el.innerHTML='';for(let i=0;i<64;i++){let b=document.createElement('button');b.className='sq '+(((i>>3)+i)%2===0?'light':'dark');if(i===selected)b.classList.add('sel');b.textContent=glyph[board[i]]||'';b.onclick=()=>chessClick(i);el.appendChild(b)}document.getElementById('chessStatus').textContent=msg+' Turno: '+(side==='white'?'Brancas':'Pretas')+'. Capturas: Brancas '+captured.white+' · Pretas '+captured.black}
-function chessClick(i){if(selected===null){if(!board[i]||color(board[i])!==side){renderChess('Selecione uma peça do lado atual.');return}selected=i;renderChess('Peça selecionada. Escolha o destino.');return}if(i===selected){selected=null;renderChess('Seleção cancelada.');return}if(!valid(selected,i)){if(board[i]&&color(board[i])===side){selected=i;renderChess('Outra peça selecionada. Escolha um destino válido.')}else renderChess('Movimento inválido para essa peça.');return}if(board[i])captured[side]++;board[i]=board[selected];delete board[selected];selected=null;side=side==='white'?'black':'white';renderChess('Jogada realizada.')}
-function resetChess(){board={...start};side='white';selected=null;captured={white:0,black:0};renderChess('Partida reiniciada.')}
+function renderChess(msg){let el=document.getElementById('chessBoard');if(!el)return;el.innerHTML='';for(let i=0;i<64;i++){let b=document.createElement('button');b.className='sq '+(((i>>3)+i)%2===0?'light':'dark');if(i===selected)b.classList.add('sel');b.textContent=glyph[board[i]]||'';b.onclick=()=>chessClick(i);el.appendChild(b)}document.getElementById('chessStatus').textContent=msg+' Turn: '+(side==='white'?'White':'Black')+'. Captures: White '+captured.white+' · Black '+captured.black}
+function chessClick(i){if(selected===null){if(!board[i]||color(board[i])!==side){renderChess('Select a piece of the current side.');return}selected=i;renderChess('Piece selected. Choose a destination.');return}if(i===selected){selected=null;renderChess('Selection canceled.');return}if(!valid(selected,i)){if(board[i]&&color(board[i])===side){selected=i;renderChess('Another piece selected. Choose a valid destination.')}else renderChess('Invalid move for this piece.');return}if(board[i])captured[side]++;board[i]=board[selected];delete board[selected];selected=null;side=side==='white'?'black':'white';renderChess('Move completed.')}
+function resetChess(){board={...start};side='white';selected=null;captured={white:0,black:0};renderChess('Game reset.')}
 resetChess();
 </script>
-<div id="google_translate_element" style="position:fixed;top:12px;right:14px;z-index:99999;background:#fffdfb;padding:7px 10px;border:1px solid #eaded6;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.12)"></div><script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'pt',autoDisplay:false},'google_translate_element');}</script><script defer src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body>
+</body>
 </html>
