@@ -6,5 +6,5 @@ document.addEventListener('DOMContentLoaded',()=>{
  const theme=document.querySelector('.theme-toggle');
  if(theme){const saved=localStorage.getItem('alexia-theme');if(saved==='dark')document.body.classList.add('dark-theme');theme.textContent=document.body.classList.contains('dark-theme')?'☀':'☾';theme.addEventListener('click',()=>{document.body.classList.toggle('dark-theme');const dark=document.body.classList.contains('dark-theme');localStorage.setItem('alexia-theme',dark?'dark':'light');theme.textContent=dark?'☀':'☾';});}
  const form=document.querySelector('#contact-form');
- if(form){form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);const subject=encodeURIComponent(data.get('subject')||'Contato pelo portfólio');const body=encodeURIComponent('Nome: '+data.get('name')+'\nE-mail: '+data.get('email')+'\n\n'+data.get('message'));location.href='mailto:alexiaamendesdev@outlook.com?subject='+subject+'&body='+body;});}
+ if(form){form.addEventListener('submit',e=>{e.preventDefault();const data=new FormDate(form);const subject=encodeURIComponent(data.get('subject')||'Portfolio contact');const body=encodeURIComponent('Name: '+data.get('name')+'\nEmail: '+data.get('email')+'\n\n'+data.get('message'));location.href='mailto:alexiaamendesdev@outlook.com?subject='+subject+'&body='+body;});}
 });
