@@ -1,0 +1,28 @@
+{
+  "name": "kiyubi-portfolio",
+  "version": "1.0.0",
+  "description": "Alexia Mendes offline portfolio",
+  "author": "Alexia Mendes",
+  "main": "main.cjs",
+  "private": true,
+  "devDependencies": {
+    "electron": "39.0.0",
+    "electron-builder": "26.0.12"
+  },
+  "build": {
+    "appId": "com.kiyubi.portfolio",
+    "productName": "Alexia Portfolio",
+    "files": [
+      "main.cjs",
+      "site/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
